@@ -1,5 +1,7 @@
 # gs1-toolkit-go
 
+[![ci](https://github.com/andrew-myers-collab/gs1-toolkit-go/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/gs1-toolkit-go/actions/workflows/ci.yml)
+
 Warehouse and shipping software reads and writes GS1 data every day: GTINs on cases, SSCCs on
 pallets, and GS1-128 element strings that carry lot, expiry, serial, count and weight. Small
 mistakes in this data (a wrong check digit, a missing FNC1 separator, a 30 February expiry) pass
