@@ -1,0 +1,2 @@
+line,status,ai_count,errors
+1,INVALID,0,"AI (10) BATCH/LOT: value 'A,""BBBBBBBBBBBBBBBBBBBBBBBBB' has 28 characters; it must have 1 to 20"

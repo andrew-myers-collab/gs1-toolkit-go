@@ -1,0 +1,18 @@
+# Synthetic batch for 'gs1 validate'. All numbers are fake.
+# The keys use the GS1 restricted-circulation range (02x / 2xx), which no company owns.
+# Lines that start with '#' are comments. "<GS>" stands for the FNC1 separator.
+
+# Pallet: SSCC, content GTIN + count, gross weight, order, ship-to GLN and postal code
+(00)002000000000000011(02)12000000000012(37)24(3301)012345(400)DEMO-PO-1001(410)0200000000011(420)90210
+
+# Case: GTIN, pack date, expiry, lot, net weight in pounds
+(01)12000000000012(13)261015(17)271130(10)DEMO-LOT-1001(3202)002750
+
+# Raw scan: GTIN, variant, customer part number, serial
+]C101120000000000292001241DEMO-CP-77<GS>21DEMO-SN-0001
+
+# Errors: content without count, count without content, wrong GLN check digit, GTIN and content together
+(00)002000000000000028(02)12000000000012
+(01)12000000000012(37)24
+(414)0200000000012
+(01)12000000000012(02)12000000000029(37)6

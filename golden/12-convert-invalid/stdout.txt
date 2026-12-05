@@ -1,0 +1,2 @@
+10LOT-1
+INVALID  AI (01) GTIN: '12000000000013' has a wrong check digit; expected 2

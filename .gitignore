@@ -1,0 +1,8 @@
+# Go build output
+/gs1-toolkit-go
+/gs1-toolkit-go.exe
+*.exe
+*.test
+*.wasm
+*.out
+demo-output.txt

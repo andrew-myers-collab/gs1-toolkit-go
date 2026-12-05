@@ -1,0 +1,5 @@
+validate
+--csv
+--ref-year
+2026
+golden/03-validate-csv/input.txt

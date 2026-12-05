@@ -1,0 +1,3 @@
+validate
+--csv
+golden/13-validate-csv-quote/input.txt

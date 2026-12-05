@@ -1,0 +1,4 @@
+validate
+--ref-year
+2026
+golden/02-validate-text/input.txt

@@ -1,0 +1,7 @@
+sscc
+--prefix
+0200000
+--serial
+1
+--count
+3

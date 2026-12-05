@@ -1,0 +1,1 @@
+[{"line":1,"input":"(01)12000000000012(10)LOT-1","valid":true,"elements":[{"ai":"01","title":"GTIN","value":"12000000000012","text":"(01) GTIN: 12000000000012 -> indicator 1, check digit 2 OK"},{"ai":"10","title":"BATCH/LOT","value":"LOT-1","text":"(10) BATCH/LOT: LOT-1"}],"errors":[]}]

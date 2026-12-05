@@ -1,0 +1,3 @@
+HRI:  (10)AB
+Input: 10AB
+  (10) BATCH/LOT: AB

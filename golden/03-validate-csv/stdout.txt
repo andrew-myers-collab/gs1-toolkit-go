@@ -1,0 +1,8 @@
+line,status,ai_count,errors
+6,OK,7,
+9,OK,5,
+12,OK,4,
+15,INVALID,2,AI (02) CONTENT requires AI (37)
+16,INVALID,2,AI (37) COUNT requires AI (02)
+17,INVALID,0,AI (414) LOC No.: '0200000000012' has a wrong check digit; expected 1
+18,INVALID,3,AI (01) and AI (02) must not be used together

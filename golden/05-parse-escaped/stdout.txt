@@ -1,0 +1,3 @@
+Input: (01)12000000000012(10)LOT\(1\)
+  (01) GTIN: 12000000000012 -> indicator 1, check digit 2 OK
+  (10) BATCH/LOT: LOT(1)

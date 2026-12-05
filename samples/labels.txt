@@ -1,0 +1,20 @@
+# Synthetic GS1 data for the demo. All numbers are fake.
+# The keys use the GS1 restricted-circulation range (02x / 2xx), which no company owns.
+# Lines that start with '#' are comments. "<GS>" stands for the FNC1 separator.
+
+# Pallet label: SSCC only
+(00)002000000000000011
+
+# Case label: GTIN-14, expiry, lot, count, net weight
+(01)12000000000012(17)271130(10)DEMO-LOT-1001(37)24(3102)001250
+
+# Raw scanner data with symbology identifier ]C1 and FNC1 separators
+]C10112000000000029<GS>10DEMO-LOT-1002<GS>21DEMO-SN-0001<GS>11261015
+
+# Month-only best-before date (day 00)
+(01)12000000000012(15)270600
+
+# Errors that the parser catches
+(01)12000000000013
+(17)270230
+10DEMO-LOT-WITHOUT-FNC1-SEPARATOR17271130

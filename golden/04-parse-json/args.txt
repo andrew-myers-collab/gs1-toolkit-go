@@ -1,0 +1,6 @@
+parse
+--json
+--rules
+--ref-year
+2026
+(01)12000000000012(10)LOT-1
